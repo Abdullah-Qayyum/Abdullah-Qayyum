@@ -21,7 +21,6 @@ I enjoy working across backend development, frontend technologies, mobile applic
 - **Restaurant POS System** — Point-of-sale system for restaurant operations.
 - **Power Play** — Sports facility booking mobile application.
 - **Credit Card Fraud Detection** — Machine learning project for fraud classification.
-- **Indian Food Classification** — Computer vision project for food image classification.
 
 ### 🎯 Areas of Interest
 
