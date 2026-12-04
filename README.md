@@ -16,9 +16,9 @@ I enjoy working across backend development, frontend technologies, mobile applic
 - **Tools:** Git, GitHub, VS Code, Linux
 
 ### 🚀 Featured Projects
-
+- **Awan Foods**  — Restaurant POS & Billing System — Restaurant point-of-sale application for product management, orders, billing, sales reports, and employee records.
+                    Tech Stack: Laravel, PHP, Vue.js, SQLite
 - **Command Guard** — Hybrid AI system for translating natural-language requests into Linux shell commands.
-- **Restaurant POS System** — Point-of-sale system for restaurant operations.
 - **Power Play** — Sports facility booking mobile application.
 - **Credit Card Fraud Detection** — Machine learning project for fraud classification.
 
